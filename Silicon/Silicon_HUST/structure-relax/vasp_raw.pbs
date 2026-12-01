@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N vasp-Si
+#PBS -q new_server
+#PBS -l nodes=1:ppn=128
+#PBS -j oe
+#PBS -o log
+#PBS -l walltime=24000:0:0
+#PBS -l cput=24000:0:0
+ulimit -s unlimited
+export OMP_NUM_THREADS=1
+cd $PBS_O_WORKDIR
+NPROCS=`wc -l < $PBS_NODEFILE`
+export OMP_NUM_THREADS=`wc -l < $PBS_NODEFILE`
+mpirun -machinefile $PBS_NODEFILE -np $NPROCS vasp_std > output
+

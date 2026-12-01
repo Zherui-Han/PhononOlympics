@@ -1,0 +1,42 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = 'Si'
+   prefix           = 'Si'
+   pseudo_dir       = './'
+/
+&SYSTEM
+   ecutwfc          = 50
+   ecutrho          = 200
+   occupations      = 'smearing'
+   degauss          = 0.005
+   smearing         = 'gaussian'
+   ntyp             = 1
+   nat              = 2
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 300
+   conv_thr         = 1e-9
+/
+&IONS
+/
+&CELL
+/
+
+ATOMIC_SPECIES
+Si 28.085 Si.pbesol-nl-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+12 12 12 0 0 0
+
+CELL_PARAMETERS angstrom
+0.00000000000000 2.71600000000000 2.71600000000000
+2.71600000000000 0.00000000000000 2.71600000000000
+2.71600000000000 2.71600000000000 0.00000000000000
+
+ATOMIC_POSITIONS angstrom
+Si 0.0000000000 0.0000000000 0.0000000000 
+Si 1.3580000000 1.3580000000 1.3580000000 
+
