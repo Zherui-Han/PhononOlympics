@@ -1,0 +1,57 @@
+ &control
+  title='MyTitle'
+  calculation='scf'
+  restart_mode='from_scratch'
+  outdir='/scratch/MatSim/a_jain/Tl3VSe4/scratch//dfpt_6_6_6123766400'
+  pseudo_dir='/scratch/MatSim/a_jain/Tl3VSe4/PP/'
+  prefix='dfpt_6_6_6123766400'
+  tprnfor=.true.
+  tstress=.true.
+ /
+
+ &system
+  ibrav=0
+  nat=8
+  ntyp=3
+  ecutwfc=80.00
+ /
+
+ &electrons
+  conv_thr=1.0d-12
+  mixing_beta=0.1
+ /
+
+ &IONS
+  
+ /
+
+ &CELL
+ /
+
+ ATOMIC_SPECIES
+  V  50.94 V.UPF
+  Se  78.97 Se.UPF
+  Tl  204.38 Tl.UPF
+ 
+
+ ATOMIC_POSITIONS crystal
+V 0.000000 -0.000000 -0.000000
+Se -0.000000 0.343102 -0.000000
+Se 0.343102 -0.000000 -0.000000
+Se 0.656898 0.656898 0.656898
+Se 0.000000 0.000000 0.343102
+Tl 0.000000 0.500000 0.500000
+Tl 0.500000 -0.000000 0.500000
+Tl 0.500000 0.500000 -0.000000
+
+
+ K_POINTS automatic
+  6 6 6 0 0 0
+ 
+
+ CELL_PARAMETERS Angstrom
+  3.8274340740 3.8274340740 3.8274340740
+  3.8274340740 -3.8274340740 -3.8274340740
+  -3.8274340740 3.8274340740 -3.8274340740
+ 
+

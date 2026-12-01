@@ -1,0 +1,591 @@
+mesh: [ 16, 16, 16 ]
+reciprocal_lattice:
+- [  -0.00000000,   0.13056689,   0.13056689 ] # a*
+- [   0.13056689,   0.00000000,   0.13056689 ] # b*
+- [   0.13056689,   0.13056689,   0.00000000 ] # c*
+microzone_lattice:
+- [  -0.00000000,   0.00816043,   0.00816043 ] # a*
+- [   0.00816043,   0.00000000,   0.00816043 ] # b*
+- [   0.00816043,   0.00816043,   0.00000000 ] # c*
+num_reduced_ir_grid_points: 145
+ir_grid_points:  # [address, weight]
+- grid_point: 0
+  weight: 1
+  grid_address: [            0,            0,            0 ]
+  q-point:      [    0.0000000,    0.0000000,    0.0000000 ]
+- grid_point: 1
+  weight: 12
+  grid_address: [            1,            0,            0 ]
+  q-point:      [    0.0625000,    0.0000000,    0.0000000 ]
+- grid_point: 2
+  weight: 12
+  grid_address: [            2,            0,            0 ]
+  q-point:      [    0.1250000,    0.0000000,    0.0000000 ]
+- grid_point: 3
+  weight: 12
+  grid_address: [            3,            0,            0 ]
+  q-point:      [    0.1875000,    0.0000000,    0.0000000 ]
+- grid_point: 4
+  weight: 12
+  grid_address: [            4,            0,            0 ]
+  q-point:      [    0.2500000,    0.0000000,    0.0000000 ]
+- grid_point: 5
+  weight: 12
+  grid_address: [            5,            0,            0 ]
+  q-point:      [    0.3125000,    0.0000000,    0.0000000 ]
+- grid_point: 6
+  weight: 12
+  grid_address: [            6,            0,            0 ]
+  q-point:      [    0.3750000,    0.0000000,    0.0000000 ]
+- grid_point: 7
+  weight: 12
+  grid_address: [            7,            0,            0 ]
+  q-point:      [    0.4375000,    0.0000000,    0.0000000 ]
+- grid_point: 8
+  weight: 6
+  grid_address: [           -8,            0,            0 ]
+  q-point:      [   -0.5000000,    0.0000000,    0.0000000 ]
+- grid_point: 18
+  weight: 24
+  grid_address: [            1,            1,            0 ]
+  q-point:      [    0.0625000,    0.0625000,    0.0000000 ]
+- grid_point: 19
+  weight: 48
+  grid_address: [            2,            1,            0 ]
+  q-point:      [    0.1250000,    0.0625000,    0.0000000 ]
+- grid_point: 20
+  weight: 48
+  grid_address: [            3,            1,            0 ]
+  q-point:      [    0.1875000,    0.0625000,    0.0000000 ]
+- grid_point: 21
+  weight: 48
+  grid_address: [            4,            1,            0 ]
+  q-point:      [    0.2500000,    0.0625000,    0.0000000 ]
+- grid_point: 22
+  weight: 48
+  grid_address: [            5,            1,            0 ]
+  q-point:      [    0.3125000,    0.0625000,    0.0000000 ]
+- grid_point: 23
+  weight: 48
+  grid_address: [            6,            1,            0 ]
+  q-point:      [    0.3750000,    0.0625000,    0.0000000 ]
+- grid_point: 24
+  weight: 48
+  grid_address: [            7,            1,            0 ]
+  q-point:      [    0.4375000,    0.0625000,    0.0000000 ]
+- grid_point: 35
+  weight: 24
+  grid_address: [            2,            2,            0 ]
+  q-point:      [    0.1250000,    0.1250000,    0.0000000 ]
+- grid_point: 36
+  weight: 48
+  grid_address: [            3,            2,            0 ]
+  q-point:      [    0.1875000,    0.1250000,    0.0000000 ]
+- grid_point: 37
+  weight: 48
+  grid_address: [            4,            2,            0 ]
+  q-point:      [    0.2500000,    0.1250000,    0.0000000 ]
+- grid_point: 38
+  weight: 48
+  grid_address: [            5,            2,            0 ]
+  q-point:      [    0.3125000,    0.1250000,    0.0000000 ]
+- grid_point: 39
+  weight: 48
+  grid_address: [            6,            2,            0 ]
+  q-point:      [    0.3750000,    0.1250000,    0.0000000 ]
+- grid_point: 40
+  weight: 24
+  grid_address: [            7,            2,            0 ]
+  q-point:      [    0.4375000,    0.1250000,    0.0000000 ]
+- grid_point: 53
+  weight: 24
+  grid_address: [            3,            3,            0 ]
+  q-point:      [    0.1875000,    0.1875000,    0.0000000 ]
+- grid_point: 54
+  weight: 48
+  grid_address: [            4,            3,            0 ]
+  q-point:      [    0.2500000,    0.1875000,    0.0000000 ]
+- grid_point: 55
+  weight: 48
+  grid_address: [            5,            3,            0 ]
+  q-point:      [    0.3125000,    0.1875000,    0.0000000 ]
+- grid_point: 56
+  weight: 48
+  grid_address: [            6,            3,            0 ]
+  q-point:      [    0.3750000,    0.1875000,    0.0000000 ]
+- grid_point: 70
+  weight: 24
+  grid_address: [            4,            4,            0 ]
+  q-point:      [    0.2500000,    0.2500000,    0.0000000 ]
+- grid_point: 71
+  weight: 48
+  grid_address: [            5,            4,            0 ]
+  q-point:      [    0.3125000,    0.2500000,    0.0000000 ]
+- grid_point: 72
+  weight: 24
+  grid_address: [            6,            4,            0 ]
+  q-point:      [    0.3750000,    0.2500000,    0.0000000 ]
+- grid_point: 88
+  weight: 24
+  grid_address: [            5,            5,            0 ]
+  q-point:      [    0.3125000,    0.3125000,    0.0000000 ]
+- grid_point: 288
+  weight: 8
+  grid_address: [            1,            1,            1 ]
+  q-point:      [    0.0625000,    0.0625000,    0.0625000 ]
+- grid_point: 289
+  weight: 24
+  grid_address: [            2,            1,            1 ]
+  q-point:      [    0.1250000,    0.0625000,    0.0625000 ]
+- grid_point: 290
+  weight: 24
+  grid_address: [            3,            1,            1 ]
+  q-point:      [    0.1875000,    0.0625000,    0.0625000 ]
+- grid_point: 291
+  weight: 24
+  grid_address: [            4,            1,            1 ]
+  q-point:      [    0.2500000,    0.0625000,    0.0625000 ]
+- grid_point: 292
+  weight: 24
+  grid_address: [            5,            1,            1 ]
+  q-point:      [    0.3125000,    0.0625000,    0.0625000 ]
+- grid_point: 293
+  weight: 24
+  grid_address: [            6,            1,            1 ]
+  q-point:      [    0.3750000,    0.0625000,    0.0625000 ]
+- grid_point: 294
+  weight: 12
+  grid_address: [            7,            1,            1 ]
+  q-point:      [    0.4375000,    0.0625000,    0.0625000 ]
+- grid_point: 303
+  weight: 6
+  grid_address: [           -1,            1,            1 ]
+  q-point:      [   -0.0625000,    0.0625000,    0.0625000 ]
+- grid_point: 306
+  weight: 24
+  grid_address: [            2,            2,            1 ]
+  q-point:      [    0.1250000,    0.1250000,    0.0625000 ]
+- grid_point: 307
+  weight: 48
+  grid_address: [            3,            2,            1 ]
+  q-point:      [    0.1875000,    0.1250000,    0.0625000 ]
+- grid_point: 308
+  weight: 48
+  grid_address: [            4,            2,            1 ]
+  q-point:      [    0.2500000,    0.1250000,    0.0625000 ]
+- grid_point: 309
+  weight: 48
+  grid_address: [            5,            2,            1 ]
+  q-point:      [    0.3125000,    0.1250000,    0.0625000 ]
+- grid_point: 310
+  weight: 48
+  grid_address: [            6,            2,            1 ]
+  q-point:      [    0.3750000,    0.1250000,    0.0625000 ]
+- grid_point: 318
+  weight: 24
+  grid_address: [           -2,            2,            1 ]
+  q-point:      [   -0.1250000,    0.1250000,    0.0625000 ]
+- grid_point: 323
+  weight: 24
+  grid_address: [            3,            3,            1 ]
+  q-point:      [    0.1875000,    0.1875000,    0.0625000 ]
+- grid_point: 324
+  weight: 48
+  grid_address: [            4,            3,            1 ]
+  q-point:      [    0.2500000,    0.1875000,    0.0625000 ]
+- grid_point: 325
+  weight: 48
+  grid_address: [            5,            3,            1 ]
+  q-point:      [    0.3125000,    0.1875000,    0.0625000 ]
+- grid_point: 326
+  weight: 24
+  grid_address: [            6,            3,            1 ]
+  q-point:      [    0.3750000,    0.1875000,    0.0625000 ]
+- grid_point: 334
+  weight: 24
+  grid_address: [           -3,            3,            1 ]
+  q-point:      [   -0.1875000,    0.1875000,    0.0625000 ]
+- grid_point: 335
+  weight: 24
+  grid_address: [           -2,            3,            1 ]
+  q-point:      [   -0.1250000,    0.1875000,    0.0625000 ]
+- grid_point: 341
+  weight: 24
+  grid_address: [            4,            4,            1 ]
+  q-point:      [    0.2500000,    0.2500000,    0.0625000 ]
+- grid_point: 342
+  weight: 48
+  grid_address: [            5,            4,            1 ]
+  q-point:      [    0.3125000,    0.2500000,    0.0625000 ]
+- grid_point: 349
+  weight: 24
+  grid_address: [           -4,            4,            1 ]
+  q-point:      [   -0.2500000,    0.2500000,    0.0625000 ]
+- grid_point: 350
+  weight: 48
+  grid_address: [           -3,            4,            1 ]
+  q-point:      [   -0.1875000,    0.2500000,    0.0625000 ]
+- grid_point: 358
+  weight: 8
+  grid_address: [            5,            5,            1 ]
+  q-point:      [    0.3125000,    0.3125000,    0.0625000 ]
+- grid_point: 366
+  weight: 24
+  grid_address: [           -5,            5,            1 ]
+  q-point:      [   -0.3125000,    0.3125000,    0.0625000 ]
+- grid_point: 367
+  weight: 48
+  grid_address: [           -4,            5,            1 ]
+  q-point:      [   -0.2500000,    0.3125000,    0.0625000 ]
+- grid_point: 368
+  weight: 24
+  grid_address: [           -3,            5,            1 ]
+  q-point:      [   -0.1875000,    0.3125000,    0.0625000 ]
+- grid_point: 383
+  weight: 24
+  grid_address: [           -6,            6,            1 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.0625000 ]
+- grid_point: 384
+  weight: 48
+  grid_address: [           -5,            6,            1 ]
+  q-point:      [   -0.3125000,    0.3750000,    0.0625000 ]
+- grid_point: 385
+  weight: 48
+  grid_address: [           -4,            6,            1 ]
+  q-point:      [   -0.2500000,    0.3750000,    0.0625000 ]
+- grid_point: 400
+  weight: 24
+  grid_address: [           -7,            7,            1 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.0625000 ]
+- grid_point: 401
+  weight: 48
+  grid_address: [           -6,            7,            1 ]
+  q-point:      [   -0.3750000,    0.4375000,    0.0625000 ]
+- grid_point: 402
+  weight: 48
+  grid_address: [           -5,            7,            1 ]
+  q-point:      [   -0.3125000,    0.4375000,    0.0625000 ]
+- grid_point: 403
+  weight: 24
+  grid_address: [           -4,            7,            1 ]
+  q-point:      [   -0.2500000,    0.4375000,    0.0625000 ]
+- grid_point: 415
+  weight: 12
+  grid_address: [           -8,            8,            1 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.0625000 ]
+- grid_point: 417
+  weight: 48
+  grid_address: [           -7,            8,            1 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.0625000 ]
+- grid_point: 418
+  weight: 48
+  grid_address: [           -6,            8,            1 ]
+  q-point:      [   -0.3750000,    0.5000000,    0.0625000 ]
+- grid_point: 419
+  weight: 48
+  grid_address: [           -5,            8,            1 ]
+  q-point:      [   -0.3125000,    0.5000000,    0.0625000 ]
+- grid_point: 434
+  weight: 24
+  grid_address: [           -7,            9,            1 ]
+  q-point:      [   -0.4375000,    0.5625000,    0.0625000 ]
+- grid_point: 436
+  weight: 48
+  grid_address: [           -6,            9,            1 ]
+  q-point:      [   -0.3750000,    0.5625000,    0.0625000 ]
+- grid_point: 437
+  weight: 24
+  grid_address: [           -5,            9,            1 ]
+  q-point:      [   -0.3125000,    0.5625000,    0.0625000 ]
+- grid_point: 453
+  weight: 24
+  grid_address: [           -6,           10,            1 ]
+  q-point:      [   -0.3750000,    0.6250000,    0.0625000 ]
+- grid_point: 579
+  weight: 8
+  grid_address: [            2,            2,            2 ]
+  q-point:      [    0.1250000,    0.1250000,    0.1250000 ]
+- grid_point: 580
+  weight: 24
+  grid_address: [            3,            2,            2 ]
+  q-point:      [    0.1875000,    0.1250000,    0.1250000 ]
+- grid_point: 581
+  weight: 24
+  grid_address: [            4,            2,            2 ]
+  q-point:      [    0.2500000,    0.1250000,    0.1250000 ]
+- grid_point: 582
+  weight: 24
+  grid_address: [            5,            2,            2 ]
+  q-point:      [    0.3125000,    0.1250000,    0.1250000 ]
+- grid_point: 583
+  weight: 12
+  grid_address: [            6,            2,            2 ]
+  q-point:      [    0.3750000,    0.1250000,    0.1250000 ]
+- grid_point: 592
+  weight: 6
+  grid_address: [           -2,            2,            2 ]
+  q-point:      [   -0.1250000,    0.1250000,    0.1250000 ]
+- grid_point: 597
+  weight: 24
+  grid_address: [            3,            3,            2 ]
+  q-point:      [    0.1875000,    0.1875000,    0.1250000 ]
+- grid_point: 598
+  weight: 48
+  grid_address: [            4,            3,            2 ]
+  q-point:      [    0.2500000,    0.1875000,    0.1250000 ]
+- grid_point: 599
+  weight: 48
+  grid_address: [            5,            3,            2 ]
+  q-point:      [    0.3125000,    0.1875000,    0.1250000 ]
+- grid_point: 607
+  weight: 24
+  grid_address: [           -3,            3,            2 ]
+  q-point:      [   -0.1875000,    0.1875000,    0.1250000 ]
+- grid_point: 614
+  weight: 24
+  grid_address: [            4,            4,            2 ]
+  q-point:      [    0.2500000,    0.2500000,    0.1250000 ]
+- grid_point: 615
+  weight: 24
+  grid_address: [            5,            4,            2 ]
+  q-point:      [    0.3125000,    0.2500000,    0.1250000 ]
+- grid_point: 623
+  weight: 24
+  grid_address: [           -4,            4,            2 ]
+  q-point:      [   -0.2500000,    0.2500000,    0.1250000 ]
+- grid_point: 624
+  weight: 24
+  grid_address: [           -3,            4,            2 ]
+  q-point:      [   -0.1875000,    0.2500000,    0.1250000 ]
+- grid_point: 640
+  weight: 24
+  grid_address: [           -5,            5,            2 ]
+  q-point:      [   -0.3125000,    0.3125000,    0.1250000 ]
+- grid_point: 641
+  weight: 48
+  grid_address: [           -4,            5,            2 ]
+  q-point:      [   -0.2500000,    0.3125000,    0.1250000 ]
+- grid_point: 657
+  weight: 24
+  grid_address: [           -6,            6,            2 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.1250000 ]
+- grid_point: 658
+  weight: 48
+  grid_address: [           -5,            6,            2 ]
+  q-point:      [   -0.3125000,    0.3750000,    0.1250000 ]
+- grid_point: 659
+  weight: 24
+  grid_address: [           -4,            6,            2 ]
+  q-point:      [   -0.2500000,    0.3750000,    0.1250000 ]
+- grid_point: 674
+  weight: 24
+  grid_address: [           -7,            7,            2 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.1250000 ]
+- grid_point: 675
+  weight: 48
+  grid_address: [           -6,            7,            2 ]
+  q-point:      [   -0.3750000,    0.4375000,    0.1250000 ]
+- grid_point: 676
+  weight: 48
+  grid_address: [           -5,            7,            2 ]
+  q-point:      [   -0.3125000,    0.4375000,    0.1250000 ]
+- grid_point: 689
+  weight: 12
+  grid_address: [           -8,            8,            2 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.1250000 ]
+- grid_point: 691
+  weight: 48
+  grid_address: [           -7,            8,            2 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.1250000 ]
+- grid_point: 692
+  weight: 48
+  grid_address: [           -6,            8,            2 ]
+  q-point:      [   -0.3750000,    0.5000000,    0.1250000 ]
+- grid_point: 693
+  weight: 24
+  grid_address: [           -5,            8,            2 ]
+  q-point:      [   -0.3125000,    0.5000000,    0.1250000 ]
+- grid_point: 708
+  weight: 24
+  grid_address: [           -7,            9,            2 ]
+  q-point:      [   -0.4375000,    0.5625000,    0.1250000 ]
+- grid_point: 710
+  weight: 48
+  grid_address: [           -6,            9,            2 ]
+  q-point:      [   -0.3750000,    0.5625000,    0.1250000 ]
+- grid_point: 727
+  weight: 8
+  grid_address: [           -6,           -6,            2 ]
+  q-point:      [   -0.3750000,   -0.3750000,    0.1250000 ]
+- grid_point: 869
+  weight: 8
+  grid_address: [            3,            3,            3 ]
+  q-point:      [    0.1875000,    0.1875000,    0.1875000 ]
+- grid_point: 870
+  weight: 24
+  grid_address: [            4,            3,            3 ]
+  q-point:      [    0.2500000,    0.1875000,    0.1875000 ]
+- grid_point: 871
+  weight: 12
+  grid_address: [            5,            3,            3 ]
+  q-point:      [    0.3125000,    0.1875000,    0.1875000 ]
+- grid_point: 880
+  weight: 6
+  grid_address: [           -3,            3,            3 ]
+  q-point:      [   -0.1875000,    0.1875000,    0.1875000 ]
+- grid_point: 887
+  weight: 24
+  grid_address: [            4,            4,            3 ]
+  q-point:      [    0.2500000,    0.2500000,    0.1875000 ]
+- grid_point: 895
+  weight: 24
+  grid_address: [           -4,            4,            3 ]
+  q-point:      [   -0.2500000,    0.2500000,    0.1875000 ]
+- grid_point: 912
+  weight: 24
+  grid_address: [           -5,            5,            3 ]
+  q-point:      [   -0.3125000,    0.3125000,    0.1875000 ]
+- grid_point: 913
+  weight: 24
+  grid_address: [           -4,            5,            3 ]
+  q-point:      [   -0.2500000,    0.3125000,    0.1875000 ]
+- grid_point: 929
+  weight: 24
+  grid_address: [           -6,            6,            3 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.1875000 ]
+- grid_point: 930
+  weight: 48
+  grid_address: [           -5,            6,            3 ]
+  q-point:      [   -0.3125000,    0.3750000,    0.1875000 ]
+- grid_point: 945
+  weight: 24
+  grid_address: [           -7,            7,            3 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.1875000 ]
+- grid_point: 946
+  weight: 48
+  grid_address: [           -6,            7,            3 ]
+  q-point:      [   -0.3750000,    0.4375000,    0.1875000 ]
+- grid_point: 947
+  weight: 24
+  grid_address: [           -5,            7,            3 ]
+  q-point:      [   -0.3125000,    0.4375000,    0.1875000 ]
+- grid_point: 961
+  weight: 12
+  grid_address: [           -8,            8,            3 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.1875000 ]
+- grid_point: 963
+  weight: 48
+  grid_address: [           -7,            8,            3 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.1875000 ]
+- grid_point: 964
+  weight: 48
+  grid_address: [           -6,            8,            3 ]
+  q-point:      [   -0.3750000,    0.5000000,    0.1875000 ]
+- grid_point: 980
+  weight: 24
+  grid_address: [           -7,            9,            3 ]
+  q-point:      [   -0.4375000,    0.5625000,    0.1875000 ]
+- grid_point: 982
+  weight: 24
+  grid_address: [           -6,            9,            3 ]
+  q-point:      [   -0.3750000,    0.5625000,    0.1875000 ]
+- grid_point: 1158
+  weight: 2
+  grid_address: [            4,            4,            4 ]
+  q-point:      [    0.2500000,    0.2500000,    0.2500000 ]
+- grid_point: 1169
+  weight: 6
+  grid_address: [           -4,            4,            4 ]
+  q-point:      [   -0.2500000,    0.2500000,    0.2500000 ]
+- grid_point: 1186
+  weight: 24
+  grid_address: [           -5,            5,            4 ]
+  q-point:      [   -0.3125000,    0.3125000,    0.2500000 ]
+- grid_point: 1203
+  weight: 24
+  grid_address: [           -6,            6,            4 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.2500000 ]
+- grid_point: 1204
+  weight: 24
+  grid_address: [           -5,            6,            4 ]
+  q-point:      [   -0.3125000,    0.3750000,    0.2500000 ]
+- grid_point: 1219
+  weight: 24
+  grid_address: [           -7,            7,            4 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.2500000 ]
+- grid_point: 1220
+  weight: 48
+  grid_address: [           -6,            7,            4 ]
+  q-point:      [   -0.3750000,    0.4375000,    0.2500000 ]
+- grid_point: 1235
+  weight: 12
+  grid_address: [           -8,            8,            4 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.2500000 ]
+- grid_point: 1237
+  weight: 48
+  grid_address: [           -7,            8,            4 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.2500000 ]
+- grid_point: 1238
+  weight: 24
+  grid_address: [           -6,            8,            4 ]
+  q-point:      [   -0.3750000,    0.5000000,    0.2500000 ]
+- grid_point: 1254
+  weight: 24
+  grid_address: [           -7,            9,            4 ]
+  q-point:      [   -0.4375000,    0.5625000,    0.2500000 ]
+- grid_point: 1468
+  weight: 6
+  grid_address: [           -5,            5,            5 ]
+  q-point:      [   -0.3125000,    0.3125000,    0.3125000 ]
+- grid_point: 1484
+  weight: 24
+  grid_address: [           -6,            6,            5 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.3125000 ]
+- grid_point: 1501
+  weight: 24
+  grid_address: [           -7,            7,            5 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.3125000 ]
+- grid_point: 1502
+  weight: 24
+  grid_address: [           -6,            7,            5 ]
+  q-point:      [   -0.3750000,    0.4375000,    0.3125000 ]
+- grid_point: 1517
+  weight: 12
+  grid_address: [           -8,            8,            5 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.3125000 ]
+- grid_point: 1519
+  weight: 48
+  grid_address: [           -7,            8,            5 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.3125000 ]
+- grid_point: 1536
+  weight: 8
+  grid_address: [           -7,           -7,            5 ]
+  q-point:      [   -0.4375000,   -0.4375000,    0.3125000 ]
+- grid_point: 1770
+  weight: 6
+  grid_address: [           -6,            6,            6 ]
+  q-point:      [   -0.3750000,    0.3750000,    0.3750000 ]
+- grid_point: 1789
+  weight: 24
+  grid_address: [           -7,            7,            6 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.3750000 ]
+- grid_point: 1805
+  weight: 12
+  grid_address: [           -8,            8,            6 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.3750000 ]
+- grid_point: 1807
+  weight: 24
+  grid_address: [           -7,            8,            6 ]
+  q-point:      [   -0.4375000,    0.5000000,    0.3750000 ]
+- grid_point: 2077
+  weight: 6
+  grid_address: [           -7,            7,            7 ]
+  q-point:      [   -0.4375000,    0.4375000,    0.4375000 ]
+- grid_point: 2098
+  weight: 12
+  grid_address: [           -8,            8,            7 ]
+  q-point:      [   -0.5000000,    0.5000000,    0.4375000 ]
+- grid_point: 2391
+  weight: 1
+  grid_address: [           -8,           -8,            8 ]
+  q-point:      [   -0.5000000,   -0.5000000,    0.5000000 ]
